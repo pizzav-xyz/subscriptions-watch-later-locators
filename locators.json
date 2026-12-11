@@ -4,11 +4,11 @@
     "ytd-browse:not([hidden]) ytd-rich-grid-renderer"
   ],
   "mediaCard": [
-    "ytd-rich-item-renderer[data-mswl-release-check-never]",
-    "ytd-rich-item-renderer:has(yt-lockup-view-model):nth-of-type(3n)"
+    "ytd-rich-item-renderer:has(yt-lockup-view-model)"
   ],
   "mediaLink": [
-    "["
+    "a.ytLockupMetadataViewModelTitle[href^=\"/watch?v=\"]",
+    "yt-lockup-view-model a[href^=\"/watch?v=\"]"
   ],
   "cardMenu": [
     ".ytLockupMetadataViewModelMenuButton button-view-model > button"
