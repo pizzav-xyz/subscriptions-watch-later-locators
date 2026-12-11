@@ -1,0 +1,25 @@
+{
+  "feedRoot": [
+    "ytd-browse[page-subtype=\"subscriptions\"]:not([hidden]) ytd-rich-grid-renderer",
+    "ytd-browse:not([hidden]) ytd-rich-grid-renderer"
+  ],
+  "mediaCard": [
+    "ytd-rich-item-renderer:has(yt-lockup-view-model)"
+  ],
+  "mediaLink": [
+    "a.ytLockupMetadataViewModelTitle[href^=\"/watch?v=\"]",
+    "yt-lockup-view-model a[href^=\"/watch?v=\"]"
+  ],
+  "cardMenu": [
+    ".ytLockupMetadataViewModelMenuButton button-view-model > button"
+  ],
+  "menuSurface": [
+    "ytd-popup-container yt-list-view-model[role=\"menu\"]"
+  ],
+  "menuDropdown": [
+    "ytd-popup-container tp-yt-iron-dropdown"
+  ],
+  "saveControl": [
+    "yt-list-item-view-model button[role=\"menuitem\"]"
+  ]
+}
